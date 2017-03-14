@@ -57,7 +57,7 @@ Sprint 4 was a bit of an all hands on deck sprint in order to get the final deli
 * Player can choose different board sizes: 10x10, 15x15, 20x20 - Complete
 * Display each player and the corresponding count-down time - Complete
 * Two players play taking turns on the same device. - Complete
-* Two players play online - In Progress
+* Two players play online - Complete
 * AI algorithm - Complete
 
 # Extra features
